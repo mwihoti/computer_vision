@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# YOLO model weights
+*.pt
+
+# Log files
+*.csv
+
+# Python
+__pycache__/
+*.pyc

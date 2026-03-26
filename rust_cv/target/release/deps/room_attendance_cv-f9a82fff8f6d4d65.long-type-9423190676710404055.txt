@@ -1,0 +1,3 @@
+ArrayBase<OwnedRepr<f32>, Dim<[usize; 4]>>
+ArrayBase<OwnedRepr<f32>, Dim<[usize; 4]>>: OwnedTensorArrayData<_>
+ndarray::ArrayBase<ndarray::data_repr::OwnedRepr<T>, D>

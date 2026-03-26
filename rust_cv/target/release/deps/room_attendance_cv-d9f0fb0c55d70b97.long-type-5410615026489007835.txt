@@ -1,0 +1,6 @@
+NonNull<OrtMemoryInfo>
+NonNull<OrtMemoryInfo>: Sync
+ort::Error<SessionBuilder>
+Option<Arc<MemoryInfo>>
+From<ort::Error<SessionBuilder>>
+NonNull<OrtMemoryInfo>: Send

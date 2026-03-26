@@ -1,0 +1,14 @@
+(dyn Operator + 'static)
+(dyn Operator + 'static): Sync
+ort::Error<SessionBuilder>
+Unique<(dyn Operator + 'static)>
+Box<(dyn Operator + 'static)>
+operator::bound::BoundOperator
+Unique<operator::bound::BoundOperator>
+Box<operator::bound::BoundOperator>
+PhantomData<Box<operator::bound::BoundOperator>>
+ort::__private::alloc::raw_vec::RawVec<Box<operator::bound::BoundOperator>>
+Vec<Box<operator::bound::BoundOperator>>
+Arc<OperatorDomain>
+smallvec::SmallVec<[Arc<OperatorDomain>; 1]>
+From<ort::Error<SessionBuilder>>

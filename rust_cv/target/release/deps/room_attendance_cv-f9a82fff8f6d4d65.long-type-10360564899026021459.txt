@@ -1,0 +1,4 @@
+ArrayBase<ViewRepr<&f32>, Dim<[usize; 4]>>
+SessionInputValue<'_>: From<ArrayBase<ViewRepr<&f32>, Dim<[usize; 4]>>>
+From<ValueRef<'_, T>>
+From<ValueRefMut<'_, T>>

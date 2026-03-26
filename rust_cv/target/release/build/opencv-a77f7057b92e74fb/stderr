@@ -1,0 +1,182 @@
+=== Crate version: 0.93.7
+=== Environment configuration:
+===   OPENCV_PACKAGE_NAME = None
+===   OPENCV_PKGCONFIG_NAME = None
+===   OPENCV_CMAKE_NAME = None
+===   OPENCV_CMAKE_BIN = None
+===   OPENCV_VCPKG_NAME = None
+===   OPENCV_LINK_LIBS = None
+===   OPENCV_LINK_PATHS = None
+===   OPENCV_INCLUDE_PATHS = None
+===   OPENCV_DISABLE_PROBES = None
+===   OPENCV_MSVC_CRT = None
+===   CMAKE_PREFIX_PATH = None
+===   OpenCV_DIR = None
+===   PKG_CONFIG_PATH = None
+===   VCPKG_ROOT = None
+===   VCPKGRS_DYNAMIC = None
+===   VCPKGRS_TRIPLET = None
+===   OCVRS_DOCS_GENERATE_DIR = None
+===   DOCS_RS = None
+===   PATH = Some("/home/mwihotidan/work/startups/room-attendance-cv/venv312/bin:/home/mwihotidan/.fly/bin:/home/mwihotidan/.cabal/bin:/home/mwihotidan/.ghcup/bin:/home/mwihotidan/.local/share/pnpm:/home/mwihotidan/.bun/bin:/home/mwihotidan/.nvm/versions/node/v24.13.0/bin:/home/mwihotidan/.local/share/solana/install/active_release/bin:/home/mwihotidan/.cargo/bin:/home/mwihotidan/.bun/bin:/home/mwihotidan/.nix-profile/bin:/nix/var/nix/profiles/default/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/mwihotidan/.antigravity/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/opt/bitcoin/bin")
+=== Enabled features:
+===   CLANG_RUNTIME
+===   HIGHGUI
+===   IMGCODECS
+===   IMGPROC
+===   VIDEOIO
+=== Detected probe priority boost based on environment vars: pkg_config: false, cmake: false, vcpkg: false
+=== Probing the OpenCV library in the following order: environment, pkg_config, cmake, vcpkg_cmake, vcpkg
+=== Can't probe using: environment, continuing with other methods because: Some environment variables are missing
+=== Probing OpenCV library using pkg_config
+=== Successfully probed using: pkg_config
+=== OpenCV library configuration: Library {
+    include_paths: [
+        "/usr/include/opencv4",
+    ],
+    version: Version {
+        major: 4,
+        minor: 13,
+        patch: 0,
+    },
+    cargo_metadata: [
+        "cargo:rustc-link-search=/usr/lib",
+        "cargo:rustc-link-lib=opencv_gapi",
+        "cargo:rustc-link-lib=opencv_stitching",
+        "cargo:rustc-link-lib=opencv_alphamat",
+        "cargo:rustc-link-lib=opencv_aruco",
+        "cargo:rustc-link-lib=opencv_bgsegm",
+        "cargo:rustc-link-lib=opencv_bioinspired",
+        "cargo:rustc-link-lib=opencv_ccalib",
+        "cargo:rustc-link-lib=opencv_cvv",
+        "cargo:rustc-link-lib=opencv_dnn_objdetect",
+        "cargo:rustc-link-lib=opencv_dnn_superres",
+        "cargo:rustc-link-lib=opencv_dpm",
+        "cargo:rustc-link-lib=opencv_face",
+        "cargo:rustc-link-lib=opencv_freetype",
+        "cargo:rustc-link-lib=opencv_fuzzy",
+        "cargo:rustc-link-lib=opencv_hdf",
+        "cargo:rustc-link-lib=opencv_hfs",
+        "cargo:rustc-link-lib=opencv_img_hash",
+        "cargo:rustc-link-lib=opencv_intensity_transform",
+        "cargo:rustc-link-lib=opencv_line_descriptor",
+        "cargo:rustc-link-lib=opencv_mcc",
+        "cargo:rustc-link-lib=opencv_quality",
+        "cargo:rustc-link-lib=opencv_rapid",
+        "cargo:rustc-link-lib=opencv_reg",
+        "cargo:rustc-link-lib=opencv_rgbd",
+        "cargo:rustc-link-lib=opencv_saliency",
+        "cargo:rustc-link-lib=opencv_signal",
+        "cargo:rustc-link-lib=opencv_stereo",
+        "cargo:rustc-link-lib=opencv_structured_light",
+        "cargo:rustc-link-lib=opencv_phase_unwrapping",
+        "cargo:rustc-link-lib=opencv_superres",
+        "cargo:rustc-link-lib=opencv_optflow",
+        "cargo:rustc-link-lib=opencv_surface_matching",
+        "cargo:rustc-link-lib=opencv_tracking",
+        "cargo:rustc-link-lib=opencv_highgui",
+        "cargo:rustc-link-lib=opencv_datasets",
+        "cargo:rustc-link-lib=opencv_text",
+        "cargo:rustc-link-lib=opencv_plot",
+        "cargo:rustc-link-lib=opencv_videostab",
+        "cargo:rustc-link-lib=opencv_videoio",
+        "cargo:rustc-link-lib=opencv_viz",
+        "cargo:rustc-link-lib=opencv_wechat_qrcode",
+        "cargo:rustc-link-lib=opencv_xfeatures2d",
+        "cargo:rustc-link-lib=opencv_shape",
+        "cargo:rustc-link-lib=opencv_ml",
+        "cargo:rustc-link-lib=opencv_ximgproc",
+        "cargo:rustc-link-lib=opencv_video",
+        "cargo:rustc-link-lib=opencv_xobjdetect",
+        "cargo:rustc-link-lib=opencv_objdetect",
+        "cargo:rustc-link-lib=opencv_calib3d",
+        "cargo:rustc-link-lib=opencv_imgcodecs",
+        "cargo:rustc-link-lib=opencv_features2d",
+        "cargo:rustc-link-lib=opencv_dnn",
+        "cargo:rustc-link-lib=opencv_flann",
+        "cargo:rustc-link-lib=opencv_xphoto",
+        "cargo:rustc-link-lib=opencv_photo",
+        "cargo:rustc-link-lib=opencv_imgproc",
+        "cargo:rustc-link-lib=opencv_core",
+    ],
+}
+=== Detected OpenCV module header dir at: /usr/include/opencv4/opencv2
+=== Found OpenCV version: 4.13.0 in headers located at: /usr/include/opencv4
+=== Generating code in: /home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out
+=== Placing generated bindings into: /home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out/opencv
+=== Using OpenCV headers from: /usr/include/opencv4
+=== Clang: clang version 21.1.8
+=== Clang command line args: [
+    "-isystem/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../include/c++/15.2.1",
+    "-isystem/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../include/c++/15.2.1/x86_64-pc-linux-gnu",
+    "-isystem/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../include/c++/15.2.1/backward",
+    "-isystem/usr/lib/clang/21/include",
+    "-isystem/usr/local/include",
+    "-isystem/usr/include",
+    "-I/usr/include/opencv4",
+    "-F/usr/include/opencv4",
+    "-I/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp",
+    "-F/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp",
+    "-DOCVRS_PARSING_HEADERS",
+    "-includeocvrs_common.hpp",
+    "-std=c++14",
+]
+=== Using environment job server with the the amount of available jobs: 6
+=== Generating 5 modules
+=== Running: "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a6ce967b0d755eb1/build-script-build" "/usr/include/opencv4" "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp" "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out" "imgcodecs" ""
+=== Running: "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a6ce967b0d755eb1/build-script-build" "/usr/include/opencv4" "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp" "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out" "core" ""
+=== Running: "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a6ce967b0d755eb1/build-script-build" "/usr/include/opencv4" "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp" "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out" "imgproc" ""
+=== Running: "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a6ce967b0d755eb1/build-script-build" "/usr/include/opencv4" "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp" "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out" "highgui" ""
+=== Running: "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a6ce967b0d755eb1/build-script-build" "/usr/include/opencv4" "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp" "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out" "videoio" ""
+=== Generated: highgui in 3.203067378s
+=== Generated: videoio in 3.253022682s
+=== Generated: imgcodecs in 3.323974762s
+=== Generated: imgproc in 4.933876278s
+=== Generated: core in 9.49719808s
+=== Total binding generation time: 9.497447848s
+=== Total binding collection time: 14.522804ms
+=== Compiler information: Tool {
+    path: "c++",
+    cc_wrapper_path: None,
+    cc_wrapper_args: [],
+    args: [
+        "-O3",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fPIC",
+        "-m64",
+        "-std=c++14",
+        "-I",
+        "/home/mwihotidan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/opencv-0.93.7/src_cpp",
+        "-I",
+        "/home/mwihotidan/work/startups/room-attendance-cv/rust_cv/target/release/build/opencv-a77f7057b92e74fb/out",
+        "-I",
+        ".",
+        "-I",
+        "/usr/include/opencv4",
+        "-Wall",
+        "-Wextra",
+        "-Wno-deprecated-declarations",
+        "-Wno-deprecated-copy",
+        "-Wno-unused-parameter",
+        "-Wno-sign-compare",
+        "-Wno-comment",
+        "-Wunused-but-set-variable",
+        "-Wno-unused-variable",
+        "-Wno-ignored-qualifiers",
+        "-Wno-return-type-c-linkage",
+        "-Wno-overloaded-virtual",
+        "-DOCVRS_FFI_EXPORT_SUFFIX=_0_93_7",
+    ],
+    env: [
+        (
+            "LC_ALL",
+            "C",
+        ),
+    ],
+    family: Gnu,
+    cuda: false,
+    removed_args: [],
+    has_internal_target_arg: false,
+}
+=== Total cpp build time: 33.828913781s

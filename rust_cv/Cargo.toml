@@ -1,0 +1,30 @@
+[package]
+name = "room-attendance-cv"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+opencv = { version = "0.93", default-features = false, features = [
+    "highgui",
+    "videoio", 
+    "imgproc",
+    "imgcodecs",
+    "clang-runtime",
+] }
+ort = { version = "2.0.0-rc.9", features = ["ndarray"] }
+ndarray = "0.17"
+csv = "1.3"
+chrono = "0.4"
+anyhow = "1.0"
+
+[[bin]]
+name = "object_counter"
+path = "src/bin/object_counter.rs"
+
+[[bin]]
+name = "traffic_analyzer"
+path = "src/bin/traffic_analyzer.rs"
+
+[[bin]]
+name = "attendance"
+path = "src/bin/attendance.rs"

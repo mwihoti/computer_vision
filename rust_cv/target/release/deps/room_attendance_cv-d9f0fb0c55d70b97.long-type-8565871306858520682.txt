@@ -1,0 +1,7 @@
+(dyn std::any::Any + 'static)
+(dyn std::any::Any + 'static): Sync
+ort::Error<SessionBuilder>
+Arc<(dyn std::any::Any + 'static)>
+Option<Arc<(dyn std::any::Any + 'static)>>
+From<ort::Error<SessionBuilder>>
+(dyn std::any::Any + 'static): Send

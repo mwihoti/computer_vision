@@ -1,0 +1,7 @@
+NonNull<OrtCustomOpDomain>
+NonNull<OrtCustomOpDomain>: Sync
+ort::Error<SessionBuilder>
+Arc<OperatorDomain>
+smallvec::SmallVec<[Arc<OperatorDomain>; 1]>
+From<ort::Error<SessionBuilder>>
+NonNull<OrtCustomOpDomain>: Send

@@ -1,0 +1,7 @@
+builder::SessionOptionsPointer
+NonNull<OrtSessionOptions>
+NonNull<OrtSessionOptions>: Sync
+ort::Error<SessionBuilder>
+Arc<builder::SessionOptionsPointer>
+From<ort::Error<SessionBuilder>>
+NonNull<OrtSessionOptions>: Send
